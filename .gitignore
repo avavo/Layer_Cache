@@ -1,0 +1,29 @@
+# Build output
+build/
+out/
+.cxx/
+.gradle/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Compiled objects/libraries
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
